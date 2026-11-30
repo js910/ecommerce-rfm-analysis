@@ -1,6 +1,0 @@
-# 데이터 수집 전용 (scripts/prepare_data.py)
-# 분석 코드(src/, notebooks/)는 이 패키지를 사용하지 않는다.
-kagglehub
-pandas
-numpy
-matplotlib

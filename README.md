@@ -25,8 +25,7 @@ ecommerce-rfm-analysis/
 │   └── prepare_data.py           # Kaggle 원본 → 분석용 샘플 생성
 ├── src/
 │   └── pipeline.py               # DataAnalyzer 클래스
-├── requirements.txt              # 분석 환경
-├── requirements-data.txt         # 데이터 수집 환경 (kagglehub)
+├── requirements.txt              # 실행 환경 (kagglehub는 데이터 수집 전용)
 ├── MISSION_GUIDE.md              # 미션 진행 가이드 (학습용)
 └── README.md
 ```
@@ -84,22 +83,25 @@ ecommerce-rfm-analysis/
 
 ## 실행 방법
 
-### 1. 데이터 준비 (최초 1회)
+### 1. 설치 (Python 3.12, pandas 2.2 이상)
+```bash
+pip install -r requirements.txt
+```
+
+### 2. 데이터 준비 (최초 1회)
 1. Kaggle 계정의 **Settings → API**에서 토큰을 발급해 `~/.kaggle/access_token`(또는 `kaggle.json`)에 저장
 2. [대회 Rules 페이지](https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/rules)에서 규칙 동의
 3. 실행 (거래 원본 다운로드 약 600MB, 이미지 약 400장. 완료 후 캐시는 삭제해도 된다)
 ```bash
-pip install -r requirements-data.txt
 python scripts/prepare_data.py
 ```
 
-### 2. 분석 실행 (Python 3.12, pandas 2.2 이상)
+### 3. 분석 실행
 ```bash
-pip install -r requirements.txt
 jupyter notebook notebooks/analysis_report.ipynb
 ```
 
-### 3. 클래스 사용 예
+### 4. 클래스 사용 예
 ```python
 from src.pipeline import DataAnalyzer
 

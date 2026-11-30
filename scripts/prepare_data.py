@@ -19,7 +19,7 @@
   - hm_image_ids.npy    : (N,) 각 이미지의 article_id (hm_images와 같은 순서)
 
 [사전 준비]
-  1. pip install -r requirements-data.txt
+  1. pip install -r requirements.txt  (kagglehub 포함)
   2. Kaggle > Settings > API > "Create New Token" → kaggle.json을
      C:\\Users\\<사용자>\\.kaggle\\kaggle.json 에 저장
      (또는 환경변수 KAGGLE_USERNAME, KAGGLE_KEY 설정)
@@ -69,7 +69,7 @@ def download_file(remote_path):
     try:
         import kagglehub
     except ImportError:
-        sys.exit("kagglehub 패키지가 없습니다 → pip install -r requirements-data.txt")
+        sys.exit("kagglehub 패키지가 없습니다 → pip install -r requirements.txt")
 
     local = Path(kagglehub.competition_download(COMPETITION, path=remote_path))
     if local.suffix == ".zip" and not remote_path.endswith(".csv"):

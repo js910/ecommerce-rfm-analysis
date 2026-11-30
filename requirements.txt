@@ -1,7 +1,8 @@
-﻿numpy
+numpy
 pandas>=2.2
 matplotlib
 seaborn
 jupyter
 ipykernel
 plotly  # 보너스 3 (인터랙티브 시각화) 전용
+kagglehub  # Kaggle 데이터 다운로드 전용 (scripts/prepare_data.py에서만 사용, 분석 코드에서는 사용하지 않음)
