@@ -1,0 +1,21 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 원본 데이터 (용량 큼 - README의 다운로드 안내로 대체)
+data/raw/*
+!data/raw/.gitkeep
+
+# 전처리 산출물 (노트북 실행 시 재생성)
+data/processed/*
+!data/processed/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

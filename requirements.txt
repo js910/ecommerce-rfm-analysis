@@ -1,0 +1,7 @@
+﻿numpy
+pandas>=2.2
+matplotlib
+seaborn
+jupyter
+ipykernel
+plotly  # 보너스 3 (인터랙티브 시각화) 전용
